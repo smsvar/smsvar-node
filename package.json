@@ -1,0 +1,24 @@
+{
+  "name": "smsvar",
+  "version": "1.0.0",
+  "description": "Official Node.js client for the SMSVAR SMS verification API: buy virtual numbers and read SMS codes.",
+  "main": "index.js",
+  "module": "index.mjs",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs",
+      "require": "./index.js"
+    }
+  },
+  "files": ["index.js", "index.mjs", "index.d.ts", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["sms", "sms-verification", "virtual-number", "otp", "receive-sms", "smsvar"],
+  "homepage": "https://smsvar.com/en/sms-verification-api",
+  "repository": { "type": "git", "url": "git+https://github.com/smsvar/smsvar-node.git" },
+  "bugs": { "url": "https://github.com/smsvar/smsvar-node/issues" },
+  "author": "IRODEV LTD <info@smsvar.com>",
+  "license": "MIT"
+}
